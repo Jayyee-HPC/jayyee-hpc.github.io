@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 218" role="img" aria-labelledby="title">
+  <title id="title">A conversation routed to three terminal sessions</title>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".85" fill="#185d50" opacity=".22"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c6151" stroke-width=".65" opacity=".16"/>
+    </pattern>
+    <g id="terminal" stroke="#204c42" stroke-linejoin="round" stroke-width="1.65">
+      <path d="m0 0 7-4h66l-7 4z" fill="#ebf6db"/>
+      <path d="m66 0 7-4v49l-7 4z" fill="#80bda2"/>
+      <path d="M0 0h66v49H0z" fill="#437865"/>
+      <path d="M0 0h66v10H0z" fill="#c3e0ad"/>
+      <path d="M4 14h58v31H4z" fill="#234f46" stroke="none"/>
+      <g fill="#477664" stroke="none"><circle cx="6" cy="5" r="1.5"/><circle cx="11" cy="5" r="1.5"/><circle cx="16" cy="5" r="1.5"/></g>
+      <path d="m11 21 7 5-7 5m12 0h7" fill="none" stroke="#d4f381" stroke-width="2.5" stroke-linecap="square"/>
+    </g>
+  </defs>
+  <path fill="#c4e6d5" d="M0 0h600v218H0z"/>
+  <path fill="url(#dots)" d="M0 0h600v218H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v218H0z"/>
+  <g fill="none" stroke="#588b72" stroke-width="1">
+    <path d="M41 30h8m-4-4v8M551 30h8m-4-4v8M41 188h8m-4-4v8M551 188h8m-4-4v8"/>
+    <g stroke-dasharray="2 5" opacity=".36"><path d="m105 147 160 56 225-80M123 128l159 55 192-68M143 172l292-104M162 85l287 99M221 66l248 85"/></g>
+  </g>
+  <g fill="#387962" opacity=".16">
+    <path d="m135 153 91-33 19 7-91 33zM265 179l72-26 17 7-72 26zM326 144l72-26 17 7-72 26zM386 108l72-26 17 7-72 26z"/>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m182 132 61 22 87-31 28 10m-81 9 26 10v9m27-38 59-21 28-10" stroke="#55896d" stroke-width="4"/>
+    <path d="m182 132 61 22 87-31 28 10m-81 9 26 10v9m27-38 59-21 28-10" stroke="#f1f7b1" stroke-width="1.8"/>
+  </g>
+  <g stroke="#285b4d" stroke-width="1.4" fill="#c5e585">
+    <ellipse cx="243" cy="154" rx="5" ry="2.8"/><ellipse cx="277" cy="142" rx="4.5" ry="2.5"/><ellipse cx="330" cy="123" rx="4.5" ry="2.5"/>
+  </g>
+  <use href="#terminal" transform="matrix(.92 -.32 0 .92 385 59)"/>
+  <use href="#terminal" transform="matrix(.92 -.32 0 .92 325 95)"/>
+  <use href="#terminal" transform="matrix(.92 -.32 0 .92 265 131)"/>
+  <g transform="matrix(1 -.35 0 1 137 81)" stroke="#204e43" stroke-width="1.85" stroke-linejoin="round">
+    <path d="m0 3 8-5h79l4 4v54l-8 5H41L23 79l-7 3v-18H4l-4-4z" fill="#7caa8d"/>
+    <path d="M4 2h76l4 4v50l-4 5H39L17 79V61H4l-4-4V7z" fill="#eef4cf"/>
+    <path d="M7 12v-4h68M7 17v6" fill="none" stroke="#fff9e5" stroke-width="2"/>
+    <path d="M84 7l7-5m-7 54 7-4" fill="none"/>
+    <g fill="#296951" stroke="#255440" stroke-width="1"><circle cx="23" cy="32" r="4.5"/><circle cx="41" cy="32" r="4.5"/><circle cx="59" cy="32" r="4.5"/></g>
+  </g>
+</svg>

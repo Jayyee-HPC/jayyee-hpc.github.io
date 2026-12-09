@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 218" role="img" aria-labelledby="title">
+  <title id="title">A highlighted traversal through a binary tree</title>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#9b5e48" opacity=".24"/></pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#ac7454" fill="none" stroke-width=".7" opacity=".22"/></pattern>
+    <g id="node" stroke="#754939" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M-17 0c0-5 7.6-9 17-9s17 4 17 9v8c0 5-7.6 9-17 9s-17-4-17-9z" fill="var(--side,#c48665)"/>
+      <path d="M-17 0c0-5 7.6-9 17-9s17 4 17 9-7.6 9-17 9-17-4-17-9z" fill="var(--face,#fff1cc)"/>
+      <ellipse cx="0" cy="0" rx="4.2" ry="2.2" fill="var(--core,#bd8b67)" stroke="none"/>
+      <path d="M9 10.3v3m4-5v2.8" stroke="#814e3f" opacity=".65" stroke-width="1"/>
+    </g>
+    <g id="pad"><ellipse cy="13" rx="22" ry="8.5" fill="#93684a" opacity=".18"/></g>
+  </defs>
+  <path fill="#f9d5b2" d="M0 0h600v218H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v218H0z"/>
+  <path fill="url(#dots)" d="M0 0h600v218H0z"/>
+  <g stroke="#b77956" stroke-width="1" fill="none"><path d="M41 30h8m-4-4v8M551 30h8m-4-4v8M41 188h8m-4-4v8M551 188h8m-4-4v8"/></g>
+  <g stroke="#bc8865" fill="none" stroke-dasharray="2 5" opacity=".66">
+    <path d="M135 48h330M115 108h370M95 169h410M300 20v173"/>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m300 47 79 54m-79-54-79 54m0 7-47 55m47-55 46 55m112-55-46 55m46-55 47 55" stroke="#814f3b" stroke-width="5.2"/>
+    <path d="m300 47 79 54m-158 7-47 55m205-55-46 55m46-55 47 55" stroke="#f8e3bb" stroke-width="2.3"/>
+    <path d="m300 47-79 54m0 7 46 55" stroke="#ee8056" stroke-width="2.3"/>
+  </g>
+  <g>
+    <use href="#pad" x="300" y="36"/><use href="#pad" x="221" y="98"/><use href="#pad" x="379" y="98"/>
+    <use href="#pad" x="174" y="160"/><use href="#pad" x="267" y="160"/><use href="#pad" x="333" y="160"/><use href="#pad" x="426" y="160"/>
+    <use href="#node" transform="translate(300 36) scale(1.26)" style="--face:#ef9c75;--side:#bf6e51;--core:#954d3b"/>
+    <use href="#node" x="221" y="98" style="--face:#ef9c75;--side:#bf6e51;--core:#954d3b"/>
+    <use href="#node" x="379" y="98"/>
+    <use href="#node" x="174" y="160"/>
+    <use href="#node" x="267" y="160" style="--face:#ef9c75;--side:#bf6e51;--core:#954d3b"/>
+    <use href="#node" x="333" y="160"/><use href="#node" x="426" y="160"/>
+  </g>
+  <g fill="none" stroke="#97563f" stroke-linecap="round" stroke-width="1.4" opacity=".9">
+    <path d="M236 154v-4h8m44 0h8v4m-60 24v4h8m44 0h8v-4"/>
+  </g>
+</svg>

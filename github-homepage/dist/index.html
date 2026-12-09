@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3049ce">
+  <meta name="description" content="Jie Yang’s portfolio on AI tooling, model infrastructure, and LeetCode in C++. Try a KV cache memory estimator and read selected solutions.">
+  <title>Jie Yang · AI, model infrastructure &amp; LeetCode</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./kv-cache.css">
+  <script defer src="./repos.js"></script>
+  <script defer src="./portfolio.js"></script>
+  <script defer src="./kv-cache.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9A11.1 11.1 0 0 0 8.49 22.54c.55.1.76-.24.76-.53l-.01-2.07c-3.09.67-3.75-1.32-3.75-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.11.08 1.69 1.14 1.69 1.14.99 1.69 2.59 1.2 3.22.92.1-.72.39-1.2.7-1.48-2.47-.28-5.07-1.23-5.07-5.49 0-1.21.44-2.2 1.14-2.97-.12-.28-.49-1.41.11-2.94 0 0 .94-.3 3.05 1.14a10.68 10.68 0 0 1 5.56 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.66.11 2.94.71.77 1.14 1.76 1.14 2.97 0 4.27-2.6 5.2-5.08 5.48.4.35.75 1.02.75 2.06l-.01 3.06c0 .29.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-3-15-3 18"/></symbol>
+    <symbol id="repo" viewBox="0 0 24 24"><path d="M5 17V5a2 2 0 0 1 2-2h12v17H7a2 2 0 1 1 0-4h12M9 7h6"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8.5 8.5 0 0 1-10-11 9 9 0 1 0 10 11Z"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#overview" aria-label="Jie Yang, homepage"><img src="./mark.svg" width="36" height="36" alt=""><span>Jie Yang<span class="brand-dot">.</span></span></a>
+      <div class="header-right">
+        <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#lab">Model lab</a><a href="#practice">LeetCode</a></nav>
+        <span class="divider"></span>
+        <button class="icon-button" id="theme" type="button" aria-label="Switch to dark theme" title="Switch to dark theme" hidden><svg class="icon"><use href="#moon"/></svg></button>
+        <a class="header-github" href="https://github.com/Jayyee-HPC" aria-label="Jayyee-HPC on GitHub"><svg class="icon"><use href="#github"/></svg></a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="overview" aria-labelledby="intro-title" class="hero">
+      <div class="shell hero-inner">
+        <div class="intro">
+          <p class="eyebrow hero-tag"><svg class="icon"><use href="#code"/></svg> AI &amp; model infrastructure</p>
+          <h1 id="intro-title">Hi, I’m <br><span>Jie Yang.</span></h1>
+          <p class="lead">I’m exploring how AI coding tools handle conversations and how much memory a model needs to serve them. I also work through LeetCode problems in C++.</p>
+          <div class="hero-actions"><a class="button primary" href="#lab"><svg class="icon"><use href="#code"/></svg>Try the model lab</a><a class="button secondary" href="#projects"><svg class="icon"><use href="#folder"/></svg>Browse projects</a></div>
+        </div>
+        <figure class="workstation">
+          <div class="drawing"><img src="./workstation.svg" width="520" height="357" alt="Isometric pixel art of a retro computer, keyboard, floppy disks, and a desk plant."></div>
+          <figcaption><span class="terminal-prompt" aria-hidden="true">&gt;_</span> ~/jayyee-hpc/ai-systems</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="projects" class="shell projects section" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow kicker"><span></span>Repository showcase</p><h2 id="projects-title">Selected projects<span class="punctuation">.</span></h2></div>
+        <a class="text-action" id="open-index" href="https://github.com/Jayyee-HPC?tab=repositories"><svg class="icon"><use href="#grid"/></svg>All repositories</a>
+      </div>
+      <div class="project-grid">
+        <article class="card"><a class="card-link" href="https://github.com/Jayyee-HPC/botmux">
+          <div class="cover"><img src="./cover-botmux.svg" width="600" height="218" alt=""></div>
+          <div class="card-body"><p class="card-topic">AI tooling</p><h3>Chat to coding agent</h3><p>Botmux gives each Feishu or Lark conversation its own coding CLI session and streams the output back to chat.</p>
+          <div class="card-base"><span class="language">Fork of deepcoldy/botmux</span><svg class="icon repo-icon" aria-hidden="true"><use href="#repo"/></svg></div></div>
+        </a></article>
+        <article class="card"><a class="card-link" href="https://github.com/Jayyee-HPC/mpi_coll_error_test/blob/0a60277967dc699982daa444b70f71cc3f16ab69/src/allreduce_error.cpp">
+          <div class="cover"><img src="./cover-mpi.svg" width="600" height="218" alt=""></div>
+          <div class="card-body"><p class="card-topic">Model infra foundations</p><h3>When all-reduce goes wrong</h3><p>Distributed training relies on workers combining values. These MPI tests explore what happens when ranks disagree on a count, type, or operation.</p>
+          <div class="card-base"><span class="language"><i class="cpp"></i>C++</span><svg class="icon repo-icon"><title>GitHub repository</title><use href="#repo"/></svg></div></div>
+        </a></article>
+        <article class="card"><a class="card-link" href="https://github.com/Jayyee-HPC/leetcode_CPP">
+          <div class="cover"><img src="./cover-leetcode.svg" width="600" height="218" alt=""></div>
+          <div class="card-body"><p class="card-topic">LeetCode practice</p><h3>Algorithms in C++</h3><p>A collection of solutions, from keeping two list pointers a fixed distance apart to pruning a binary search tree.</p>
+          <div class="card-base"><span class="language"><i class="cpp"></i>C++</span><svg class="icon repo-icon"><title>GitHub repository</title><use href="#repo"/></svg></div></div>
+        </a></article>
+      </div>
+    </section>
+    <section id="lab" class="shell section" aria-labelledby="kv-title">
+      <div class="kv-heading"><p class="eyebrow kicker"><span></span>Inference lab</p>
+        <h2 id="kv-title">KV cache estimator<span class="punctuation">.</span></h2>
+        <p class="kv-intro">A language model keeps keys and values from earlier tokens so it can reuse them. How much memory does that take as the context or batch grows?</p>
+      </div>
+      <div class="kv-panel">
+        <div class="kv-body">
+          <div class="kv-settings">
+            <p class="kv-caption" id="kv-config">Inference settings</p>
+            <p id="kv-example" class="kv-example">Example with 4 sequences of 4,096 cached tokens each, using BF16 precision.</p>
+            <div id="kv-fields" class="kv-fields" role="group" aria-labelledby="kv-config" hidden>
+              <label>Tokens per sequence<input id="kv-tokens" type="number" inputmode="numeric" min="1" max="1048576" step="1" value="4096" required aria-describedby="kv-error"></label>
+              <label>Sequences<input id="kv-batch" type="number" inputmode="numeric" min="1" max="4096" step="1" value="4" required aria-describedby="kv-error"></label>
+              <label>Cache precision<span class="kv-select"><select id="kv-precision"><option selected>BF16</option><option>FP8</option><option>FP32</option></select></span></label>
+            </div>
+            <p id="kv-error" class="kv-error" aria-live="polite" hidden></p>
+            <p class="kv-architecture">32 layers · 8 KV heads · 128 dimensions per head</p>
+          </div>
+          <div class="kv-result">
+            <p class="kv-caption" id="kv-output-label">Estimated cache memory</p>
+            <output for="kv-tokens kv-batch kv-precision" aria-labelledby="kv-output-label" aria-live="polite" aria-atomic="true" class="kv-amount"><span id="kv-total">2</span> <span id="kv-unit">GiB</span></output>
+            <p id="kv-detail">128 KiB per cached token × 16,384 tokens across the batch</p>
+          </div>
+        </div>
+        <details><summary>Formula and assumptions</summary>
+          <p class="kv-formula">Bytes = 2 × layers × KV heads × head dimension × bytes per value × tokens per sequence × sequences</p>
+          <p>Each layer stores both a key and a value. FP8 uses one byte per value, BF16 uses two, and FP32 uses four. Divide the total bytes by 2<sup>30</sup> to get GiB.</p>
+          <p>This estimates a full, unsharded cache with equal-length sequences and no shared prefixes. It excludes model weights, activations, and runtime overhead such as padding and quantization metadata. <a href="https://huggingface.co/blog/kv-cache-quantization">Read Hugging Face’s explanation of KV cache memory.</a></p>
+        </details>
+      </div>
+    </section>
+    <section id="practice" class="shell section practice" aria-labelledby="practice-title">
+      <div class="section-heading"><div><p class="eyebrow kicker"><span></span>LeetCode notebook</p><h2 id="practice-title">Inside two C++ solutions<span class="punctuation">.</span></h2></div></div>
+      <div class="notes-grid">
+        <article class="solution-note">
+          <p class="card-topic">Problem 19 · Two pointers</p><h3>Remove Nth Node From End of List</h3>
+          <p>Start one pointer <em>n</em> nodes ahead. When it reaches the end, the gap tells you which node to unlink. The list only needs one pass.</p>
+          <div class="example"><span>Example</span><code>[1, 2, 3, 4, 5], n = 2</code><span>Result</span><code>[1, 2, 3, 5]</code></div>
+          <a href="https://github.com/Jayyee-HPC/leetcode_CPP/blob/159cf8734e23ce4b4ad4035cf4334c686ac6f0a6/Algorithms/List/19_Remove_Nth_Node/SolutionOPT.cpp"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Read the two-pointer solution</a>
+        </article>
+        <article class="solution-note">
+          <p class="card-topic">Problem 669 · Tree pruning</p><h3>Trim a Binary Search Tree</h3>
+          <p>If a node exceeds the upper bound, its entire right subtree is out of range too. Recursing into the left subtree keeps the search focused.</p>
+          <div class="example"><span>Bounds</span><code>[1, 3]</code><span>At node 4</span><code>Keep searching left</code></div>
+          <a href="https://github.com/Jayyee-HPC/leetcode_CPP/blob/159cf8734e23ce4b4ad4035cf4334c686ac6f0a6/DataStruct/BTree/669TrimBST/Solution.cpp"><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Read the tree solution</a>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="shell about section" aria-labelledby="about-title">
+      <div class="about-grid"><div><p class="eyebrow kicker"><span></span>About me</p><h2 id="about-title">From systems to AI<span class="punctuation">.</span></h2></div>
+      <div class="about-text"><p>On GitHub, I’m <a href="https://github.com/Jayyee-HPC">@Jayyee-HPC</a>. My starting point was <a href="https://github.com/Jayyee-HPC/OS_HW">operating systems coursework</a> and <a href="https://github.com/Jayyee-HPC/Algorithms_CPP">implementing algorithms in C++</a>. I’m now applying that systems perspective to the tools around language models and the memory they need at inference time.</p></div></div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><span class="footer-name"><img src="./mark.svg" width="25" height="25" alt="">Jie Yang</span><a href="https://github.com/Jayyee-HPC"><svg class="icon"><use href="#github"/></svg>Jayyee-HPC</a></div></footer>
+  <dialog id="archive" aria-labelledby="archive-title">
+    <div class="dialog-head"><div><p class="eyebrow kicker"><span></span>Jayyee-HPC</p><h2 id="archive-title">Repository index<span class="punctuation">.</span></h2></div><button id="close-index" type="button" class="icon-button" aria-label="Close repository index"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div class="index-controls"><label class="searchbox"><svg class="icon"><use href="#search"/></svg><input id="repo-search" type="search" placeholder="Search repositories" aria-label="Search repositories"></label><label class="selectbox"><span class="sr-only">Repository type</span><select id="repo-type"><option value="all">All types</option><option value="original">Originals</option><option value="fork">Forks</option></select></label></div>
+    <div class="result-count" id="result-count" role="status" aria-live="polite"></div>
+    <ul id="repo-list"></ul><div class="dialog-foot"><span>Public repositories</span><a href="https://github.com/Jayyee-HPC?tab=repositories">View on GitHub</a></div>
+  </dialog>
+</body>
+</html>
